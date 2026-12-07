@@ -5,7 +5,7 @@ summary: 现代生活里，广告和公路都是作为辅助功能却都占据�
 tags:
 categories:
 topics:
-series:
+series: weird
 status: idea
 ---
 

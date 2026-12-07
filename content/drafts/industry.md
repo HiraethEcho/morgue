@@ -4,7 +4,7 @@ date: 2025-11-05
 summary:
 tags:
   - myth
-  - 社会批判
+  - social-critique
   - industry
 categories: critique
 topics: itl

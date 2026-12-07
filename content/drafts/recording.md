@@ -3,7 +3,7 @@ title: 记录生活
 date: 2026-05-09
 summary:
 tags:
-  - life
+    - life
 categories: introspection
 topics:
 series: creator
@@ -27,6 +27,8 @@ linux上一大堆查看log的程序，log就不是给人看的。
 
 影视飓风的Tim说，视频有神奇的魔力，把记忆变清晰。
 但为什么？ memory is just story we tell ourselves.
+
+《再见绘梨》则提出另一种恰恰相反的观点，影响可以改变人对事物/人物的描述。通过加入一点奇幻色彩，影像恰恰可以对现实产生背离。
 
 倒数时刻 中的主角是话剧作者，把生活的一切都当作创作的材料。
 

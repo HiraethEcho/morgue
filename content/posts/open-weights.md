@@ -7,7 +7,6 @@ categories:
 topics:
 series:
 genres:
-draft: true
 status:
 ---
 
