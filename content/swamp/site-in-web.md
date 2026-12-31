@@ -3,6 +3,8 @@ title: 互联网中的个人网站
 date: 2026-04-21
 summary:
 tags:
+  - site
+  - web
 categories:
 topics:
 series: creator

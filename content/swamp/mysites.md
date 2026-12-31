@@ -4,7 +4,7 @@ summary: 建站资料，技术和服务汇总
 date: 2025-08-17
 tags:
   - site
-categories: plan
+series: site
 ---
 
 # 我的网站们

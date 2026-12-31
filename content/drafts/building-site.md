@@ -7,6 +7,7 @@ tags:
   - web
   - site
   - indieweb
+series: site
 ---
 
 # 建站杂感
