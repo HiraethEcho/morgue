@@ -1,5 +1,5 @@
 ---
-title: Mathematical and Computational Linguistics
+title: 数学与计算语言学
 source: https://www.its.caltech.edu/~matilde/MAT1509HS2019.html
 date: 2025-05-22T20:09:21+08:00
 description:
@@ -161,7 +161,3 @@ Links to articles and reading suggestions for presentations:
 		Suleiman Motasem，“阿拉伯计算语言学”
 	- Jesse Frolich and Andrew Wilson, "toki pun-a: a computational approach to jokes (i.e. syntactic ambiguity)"  
 		Jesse Frolich 和 Andrew Wilson，“toki pun-a：笑话的计算方法（即句法歧义）”
-
----
-
-normal 正常

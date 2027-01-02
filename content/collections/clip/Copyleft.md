@@ -1,3 +1,8 @@
+---
+title: copyleft
+date: 2025-07-03
+---
+
 Feed: 奇客Solidot–传递最新科技情报
 Title: Copyleft-next 项目重新启动
 Date: Thu, 03 Jul 2025 13:48:52 +0800

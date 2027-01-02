@@ -1,5 +1,5 @@
 ---
-title: "Leiden Declaration on Artificial Intelligence and Mathematics"
+title: "莱顿宣言"
 date: 2026-06-03
 ---
 meta

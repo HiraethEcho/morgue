@@ -1,7 +1,6 @@
 ---
 title: 建站杂感
 date: 2026-06-18
-series: creator
 status: wip
 tags:
   - web

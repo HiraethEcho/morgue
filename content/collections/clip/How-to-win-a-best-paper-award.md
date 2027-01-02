@@ -1,5 +1,5 @@
 ---
-title: "How to win a best paper award      (or, an opinionated take on how to do important research)"
+title: "How to win a best paper award"
 date:
 ---
 meta
